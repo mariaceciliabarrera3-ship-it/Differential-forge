@@ -1,0 +1,57 @@
+modules:
+  jira:issuePanel:
+    - key: differential-panel
+      resource: panel
+      resolver:
+        function: resolver
+      render: native
+      title: Differential
+      icon: resource:icons;differential.svg
+      allowMultiple: false
+
+  jira:workflowValidator:
+    - key: differential-gate
+      name: Differential gate
+      description: >-
+        Blocks the transition until the team has recorded a closure decision in the
+        Differential issue panel: either a root cause whose leading hypothesis survived
+        an attempted falsification with entropy below the team's threshold, or an
+        explicit "collapse under uncertainty" with reasons.
+      function: validate
+      projectTypes:
+        - company-managed
+
+  jira:projectPage:
+    - key: differential-project-page
+      resource: project-page
+      resolver:
+        function: resolver
+      render: native
+      title: Differential
+      icon: resource:icons;differential.svg
+
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: validate
+      handler: index.validate
+
+resources:
+  - key: panel
+    path: src/frontend/index.jsx
+  - key: project-page
+    path: src/frontend/project.jsx
+  - key: icons
+    path: static/icons
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - storage:app
+
+app:
+  runtime:
+    name: nodejs22.x
+  # `forge register` replaces this placeholder with the identifier of your app.
+  id: ari:cloud:ecosystem::app/REPLACE-WITH-YOUR-APP-ID

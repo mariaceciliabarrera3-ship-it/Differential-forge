@@ -1,0 +1,30 @@
+{
+  "name": "differential-forge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Differential: a Forge app that keeps a team's distribution of credibility visible during an investigation, and gates the root-cause declaration on an attempted falsification.",
+  "license": "MIT",
+  "author": "Cecilia Barrera",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "lint": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "^8.5.1",
+    "@forge/bridge": "^7.4.0",
+    "@forge/kvs": "^2.1.3",
+    "@forge/react": "^12.6.0",
+    "@forge/resolver": "^2.0.2"
+  },
+  "devDependencies": {
+    "@babel/parser": "^7.29.17",
+    "@forge/manifest": "^13.9.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^2.1.1",
+    "yaml": "^2.9.1"
+  }
+}
