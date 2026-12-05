@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Differential">
+  <rect x="3" y="12" width="4" height="9" rx="1" fill="#1e3a5f"/>
+  <rect x="10" y="5" width="4" height="16" rx="1" fill="#6b3fa0"/>
+  <rect x="17" y="15" width="4" height="6" rx="1" fill="#2c5c8f"/>
+  <path d="M2 9h20" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2 2"/>
+</svg>
