@@ -56,4 +56,4 @@ resolver.define('getProjectMetrics', (request) => projects.metrics({ context: re
 
 const validate = createValidator({ store, jira });
 
-module.exports = { handler: resolver.getDefinitions(), validate, actions: PANEL_ACTIONS };
+module.exports = { handler: resolver.getDefinitions, validate, actions: PANEL_ACTIONS };
